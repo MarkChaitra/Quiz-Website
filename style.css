@@ -73,3 +73,9 @@ footer {
 footer a{
     color: white;
 }
+
+@media (max-width: 800px) {
+    .quiz-holder{
+        width: 70%;
+    }
+}
